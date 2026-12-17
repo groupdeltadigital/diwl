@@ -1,0 +1,20 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+# notes and docs stay in the private workspace, never in this repo
+*.md
+*.mdx
+# never commit these
+.env
+.env.*
+*.pem
+*.key
+node_modules/
+*.log
+*.map
+.cache/
+*.zip
